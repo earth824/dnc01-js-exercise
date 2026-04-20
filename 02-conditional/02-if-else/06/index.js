@@ -1,15 +1,11 @@
 (function () {
   // Insert code here
   // let input1 = prompt('Enter first number : ');
-
   // if (!isValidValue(input1)) return;
-
   // let input2 = prompt('Enter second number : ');
   // if (!isValidValue(input2)) return;
-
   // let sum = Number(input1) + Number(input2);
   // alert(`The sum of ${input1} and ${input2} is ${sum}`);
-
   // if(input1 || input2 === null) {
   //   alert('Cancelled');
   // } else if(input1.trim() === '' || input2.trim() === ''){

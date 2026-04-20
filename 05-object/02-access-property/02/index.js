@@ -9,6 +9,14 @@
   //   email: emailInput,
   // };
   // console.log(user);
+  
+  //Short version
+  // const user = {
+  //   userName: ask('Enter username:'),
+  //   password: ask('Enter password:'),
+  //   email: ask('Enter email:')
+  // };
+  // console.log(user);
 })();
 
 function validateInput(value) {
